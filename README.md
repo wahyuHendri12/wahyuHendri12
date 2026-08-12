@@ -9,7 +9,7 @@ Mobile Programmer yang fokus di **Flutter & Dart**, dan juga terbiasa mengerjaka
 - 🌱 Selalu belajar hal baru untuk meningkatkan kualitas kode dan produk
 - 💬 Terbuka untuk kolaborasi project maupun diskusi teknis
 
-## 🧰 Tech Stack
+## 🧰 Focused Tech Stack
 
 **Mobile**
 ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
